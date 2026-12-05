@@ -1,0 +1,26 @@
+# Python + React ポモドーロタイマー学習用土台
+
+## ディレクトリ構成
+
+python_pomodoro/
+├── backend/
+│   ├── app/
+│   │   ├── main.py          # FastAPIアプリ本体・CORS設定・ルーター登録
+│   │   ├── database.py      # SQLite接続・SessionLocal・Base定義
+│   │   ├── models.py        # SQLAlchemyモデル（4テーブル + 外部キー制約）
+│   │   ├── schemas.py       # Pydanticスキーマ（リクエスト/レスポンスの型定義）
+│   │   ├── auth.py          # パスワードハッシュ化・JWT生成/検証・現在ユーザー取得
+│   │   └── routers/
+│   │       ├── auth.py      # /auth/signup, /auth/login
+│   │       └── users.py     # /users/me, /users/me/settings
+│   ├── requirements.txt
+│   └── .env.example
+└── frontend/
+    ├── index.html
+    ├── package.json
+    ├── vite.config.js
+    └── src/
+        ├── App.jsx
+        ├── main.jsx
+        ├── api/client.js
+        └── index.css
